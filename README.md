@@ -1,9 +1,3 @@
-Perfect, Vishu — that’s *exactly* what a professional open-source or internal engineering project needs 💯.
-Below is a complete, ready-to-use **README.md** for your `QueueCTL` system that explains **everything** — from architecture and logic to testing, automation, and edge-case handling.
-
-You can copy-paste this directly into a file named **`README.md`** in your project root (`FLAM_Backend/README.md`).
-
----
 
 # 🧠 QueueCTL — Advanced Background Job Queue System
 

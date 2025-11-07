@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite
+*.log
+logs/
+*.json
+
+# Virtual environment
+venv/
+.env/
+.envrc
+
+# System / Editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Test artifacts
+*.pytest_cache/
+.cache/
+test_output/
